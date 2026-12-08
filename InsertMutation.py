@@ -1,8 +1,4 @@
 
-
-import random
-
-
 import random
 
 
@@ -13,10 +9,10 @@ def insertMutation(newGen):
             fromIndex = random.randrange(len(chromosome))
             geneToInsert = chromosome.pop(fromIndex)
 
-            target_index = random.randrange(len(chromosome) + 1)
-            while target_index == fromIndex:
-                target_index = random.randrange(len(chromosome) + 1)
+            targetIndex = random.randrange(len(chromosome) + 1)
+            while targetIndex == fromIndex:
+                targetIndex = random.randrange(len(chromosome) + 1)
 
-            chromosome.insert(target_index, geneToInsert)
+            chromosome.insert(targetIndex, geneToInsert)
         mutatedList.append(chromosome)
     return mutatedList
